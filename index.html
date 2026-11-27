@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" CONTENT="width-device-width", initial-scale="1">
+        <title>Recipie Finder</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>Recipie Finder</h1>
+            <p>Search recipies, save the ones you like.</p>
+        </header>
+
+        <div class="container">
+
+            <div class="controls">
+                <form id="search-form">
+                    <input type="text" id="search" placeholder="Search recipies...">
+                    <button type="submit">Search</button>
+                </form>
+
+                <select id="category">
+                    <option value="All categories"></option>
+                </select>
+
+                <select id="area">
+                <option value="">All cuisines</option>
+                </select>
+
+                <button id="random">Random recipie</button>
+            </div>
+
+            <div class="tabs">
+                <button id="all-tab" class="active">All recipies</button>
+                <button id="fav-tab">Favorites (<span id="fav-count">0</span>)</button>
+            </div>
+
+            <p id="status"></p>
+            <div id="grid" class="grid"></div>
+            
+        </div>
+
+        <!-- recipie popup-->
+         <div id="modal" class="modal hidden">
+            <div class="modal-box">
+                <button id="modal-close" class="close">X</button>
+                <div id="modal body"></div>
+            </div>
+         </div>
+
+         <script src="skript.js"></script>
+    </body>
+</html>
